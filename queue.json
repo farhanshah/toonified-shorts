@@ -875,7 +875,8 @@
    "toonified stories"
   ],
   "publish_uk": "2027-01-01 20:30",
-  "status": "hold_revoice"
+  "status": "queued",
+  "cover": "https://raw.githubusercontent.com/farhanshah/toonified-shorts/main/covers/23.jpg"
  },
  {
   "n": 22,
@@ -896,7 +897,8 @@
    "toonified stories"
   ],
   "publish_uk": "2027-01-02 14:30",
-  "status": "hold_revoice"
+  "status": "queued",
+  "cover": "https://raw.githubusercontent.com/farhanshah/toonified-shorts/main/covers/22.jpg"
  },
  {
   "n": 25,
@@ -917,7 +919,8 @@
    "toonified stories"
   ],
   "publish_uk": "2027-01-02 20:30",
-  "status": "hold_revoice"
+  "status": "queued",
+  "cover": "https://raw.githubusercontent.com/farhanshah/toonified-shorts/main/covers/25.jpg"
  },
  {
   "n": 19,
@@ -938,7 +941,8 @@
    "toonified stories"
   ],
   "publish_uk": "2027-01-03 14:30",
-  "status": "hold_revoice"
+  "status": "queued",
+  "cover": "https://raw.githubusercontent.com/farhanshah/toonified-shorts/main/covers/19.jpg"
  },
  {
   "n": 26,
@@ -959,7 +963,8 @@
    "toonified stories"
   ],
   "publish_uk": "2027-01-03 20:30",
-  "status": "hold_revoice"
+  "status": "queued",
+  "cover": "https://raw.githubusercontent.com/farhanshah/toonified-shorts/main/covers/26.jpg"
  },
  {
   "n": 24,
@@ -980,7 +985,8 @@
    "toonified stories"
   ],
   "publish_uk": "2027-01-04 14:30",
-  "status": "hold_revoice"
+  "status": "queued",
+  "cover": "https://raw.githubusercontent.com/farhanshah/toonified-shorts/main/covers/24.jpg"
  },
  {
   "n": 27,
