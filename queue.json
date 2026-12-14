@@ -1007,7 +1007,8 @@
    "toonified stories"
   ],
   "publish_uk": "2027-01-04 20:30",
-  "status": "hold_revoice"
+  "status": "queued",
+  "cover": "https://raw.githubusercontent.com/farhanshah/toonified-shorts/main/covers/27.jpg"
  },
  {
   "n": 34,
@@ -1028,7 +1029,8 @@
    "toonified stories"
   ],
   "publish_uk": "2027-01-05 14:30",
-  "status": "hold_revoice"
+  "status": "queued",
+  "cover": "https://raw.githubusercontent.com/farhanshah/toonified-shorts/main/covers/34.jpg"
  },
  {
   "n": 28,
@@ -1049,7 +1051,8 @@
    "toonified stories"
   ],
   "publish_uk": "2027-01-05 20:30",
-  "status": "hold_revoice"
+  "status": "queued",
+  "cover": "https://raw.githubusercontent.com/farhanshah/toonified-shorts/main/covers/28.jpg"
  },
  {
   "n": 37,
